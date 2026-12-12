@@ -4,7 +4,7 @@
 
 ### Identificación y fuentes
 
-- Responsable: **@VictorMoreno-Code** (equipo con @TheMike54 e @IanRey692). Este archivo documenta mi uso de IA; el de mis compañeros está en el registro del equipo enlazado abajo o en el repositorio de origen.
+- Responsable: **@VictorMoreno-Code** (equipo con @TheMike54 e @IanRey692). Este archivo documenta mi uso de IA y el de @TheMike54 en la auditoría y los recursos.
 - Corte documental: **11 de diciembre de 2026**.
 - [Ficha del proyecto y evidencia](../README.md).
 - Código de referencia: [`015dedd`](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/commit/015dedd) (PR #12) y [`ae1037c`](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/commit/ae1037c) (PR #6).
@@ -16,11 +16,17 @@ Según `docs/LICENCIAS.md` del repositorio, los sprites de la Noche 3 se generar
 
 Para mi parte usé **Claude Code (Anthropic)** como apoyo para escribir y revisar el código GML (la lógica de la Operadora, los tiempos del teléfono y las llamadas perdidas, la respiración y la aplicación del volumen). Las imágenes de la Noche 3 se hicieron con **Google Flow**, como indica `docs/LICENCIAS.md`. Yo definí el comportamiento esperado, revisé el código generado, lo probé en GameMaker antes de subir mis commits y el equipo y el responsable del curso lo revisaron en los PR.
 
+### Uso de IA de @TheMike54
+
+- **Auditoría ([PR #5](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/5)):** subagentes de Claude (Opus 5.5) y Codex (GPT-6.1-sol) buscaron los hallazgos, y cada uno lo verificó el otro modelo; el método está en los documentos del PR.
+- **Noche 3 ([PR #12](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/12)):** imágenes con Google Flow (Nano Banana Pro) y voces con edge-tts; los sonidos sin voz se sintetizaron con ffmpeg.
+- **Oficina de noche ([PR #11](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/11)):** la fotografía original de la oficina se editó con Google Flow (Nano Banana Pro); los rayos del láser y el efecto de pantalla se dibujaron por código.
+
 ## English
 
 ### Identification and sources
 
-- Author: **@VictorMoreno-Code** (team with @TheMike54 and @IanRey692). This file documents my own AI use; my teammates' use is in the team register linked below or in the source repository.
+- Author: **@VictorMoreno-Code** (team with @TheMike54 and @IanRey692). This file documents my own AI use and @TheMike54's in the audit and the assets.
 - Documentation date: **December 11, 2026**.
 - [Project page and evidence](../README.md).
 - Source reference: [`015dedd`](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/commit/015dedd) (PR #12) and [`ae1037c`](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/commit/ae1037c) (PR #6).
@@ -31,3 +37,9 @@ Para mi parte usé **Claude Code (Anthropic)** como apoyo para escribir y revisa
 Per the repository's `docs/LICENCIAS.md`, the Night 3 sprites were generated with Google Flow (Nano Banana Pro) and composited with Python (Pillow); the voices were generated with edge-tts and processed with ffmpeg; non-voice sounds were synthesized with ffmpeg. That asset work is by @TheMike54. My part is GML code (the Operator, the phone and the breathing in PR #12; the volume handling in PR #6), reviewed and tested by the team and by the course owner in the PR #12 QA.
 
 For my part I used **Claude Code (Anthropic)** to help write and review the GML code (the Operator logic, the phone timing and missed calls, the breathing and the volume handling). The Night 3 images were made with **Google Flow**, as recorded in `docs/LICENCIAS.md`. I defined the expected behavior, reviewed the generated code, tested it in GameMaker before pushing my commits, and the team and the course owner reviewed it in the PRs.
+
+### AI use by @TheMike54
+
+- **Audit ([PR #5](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/5)):** Claude (Opus 5.5) subagents and Codex (GPT-6.1-sol) searched for findings, and each one was verified by the other model; the method is in the PR documents.
+- **Night 3 ([PR #12](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/12)):** images made with Google Flow (Nano Banana Pro) and voices with edge-tts; non-voice sounds were synthesized with ffmpeg.
+- **Night Office ([PR #11](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/11)):** the original office photograph was edited with Google Flow (Nano Banana Pro); the laser rays and the screen effect were drawn by code.

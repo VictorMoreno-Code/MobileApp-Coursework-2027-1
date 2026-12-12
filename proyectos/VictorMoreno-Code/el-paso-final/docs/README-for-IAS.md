@@ -4,7 +4,7 @@
 
 ### Identificación y fuentes
 
-- Responsable: **@VictorMoreno-Code** (proyecto de equipo con @TheMike54 e @IanRey692). Este archivo documenta mi uso de IA; el de mis compañeros está en el registro del equipo enlazado abajo o en el repositorio de origen.
+- Responsable: **@VictorMoreno-Code** (proyecto de equipo con @TheMike54 e @IanRey692). Este archivo documenta mi uso de IA y el de @TheMike54; el de @IanRey692 está en el registro del equipo enlazado abajo.
 - Corte documental: **11 de diciembre de 2026**.
 - [Ficha del proyecto y evidencia](../README.md).
 - Código de referencia: [`f0b5de3`](https://github.com/TheMike54/el-paso-final/commit/f0b5de3).
@@ -23,11 +23,22 @@ En mis aportaciones usé dos herramientas de IA:
 
 Yo definí qué debía hacer cada aportación, elegí y revisé los resultados de la IA, probé los cambios en el juego antes de abrir cada PR y la revisión del equipo los aprobó antes del merge. Además hice a mano las pruebas en la tablet Galaxy Tab S9 FE con control del issue #3.
 
+### Uso de IA de @TheMike54
+
+Cada PR suyo declara qué herramienta se usó y para qué parte:
+
+- **Claude Code (Anthropic):** escribió la mayor parte del código, las escenas, los guiones de prueba, los flujos de CI y la documentación de sus PR, a partir del diseño y las decisiones del equipo.
+- **Codex (OpenAI):** tareas delimitadas y parte de la auditoría de documentación del [PR #11](https://github.com/TheMike54/el-paso-final/pull/11), y revisión de los flujos de referencia del [PR #30](https://github.com/TheMike54/el-paso-final/pull/30).
+- **Google Flow (Nano Banana Pro) y Gemini:** el arte de La Celda y las hojas de animación del personaje, recortadas y montadas con scripts.
+- **Google Flow (Veo 3.1) y Google Flow Music (Lyria 3.5):** las cinemáticas, el fondo animado del menú y la música del menú.
+
+Los cambios se comprobaron con el validador y los guiones de prueba del proyecto; cada PR lleva su evidencia de QA.
+
 ## English
 
 ### Identification and sources
 
-- Author: **@VictorMoreno-Code** (team project with @TheMike54 and @IanRey692). This file documents my own AI use; my teammates' use is in the team register linked below or in the source repository.
+- Author: **@VictorMoreno-Code** (team project with @TheMike54 and @IanRey692). This file documents my own AI use and @TheMike54's; @IanRey692's is in the team register linked below.
 - Documentation date: **December 11, 2026**.
 - [Project page and evidence](../README.md).
 - Source reference: [`f0b5de3`](https://github.com/TheMike54/el-paso-final/commit/f0b5de3).
@@ -45,3 +56,14 @@ I used two AI tools for my contributions:
 - **Google Flow:** to generate the images (seven charm icons, Spitting Mushroom sprites, Las Raíces background layers) and the closing-screen music (Google Flow Music).
 
 I defined what each contribution had to do, chose and reviewed the AI output, tested the changes in the game before opening each PR, and the team reviewed them before merging. I also ran the manual tablet + controller tests of issue #3 myself on a Galaxy Tab S9 FE.
+
+### AI use by @TheMike54
+
+Each of their PRs states which tool was used and for which part:
+
+- **Claude Code (Anthropic):** wrote most of the code, scenes, test scripts, CI workflows and documentation of their PRs, from the team's design and decisions.
+- **Codex (OpenAI):** scoped tasks and part of the documentation audit in [PR #11](https://github.com/TheMike54/el-paso-final/pull/11), and review of the reference workflows for [PR #30](https://github.com/TheMike54/el-paso-final/pull/30).
+- **Google Flow (Nano Banana Pro) and Gemini:** the La Celda art and the character's animation sheets, cropped and assembled by scripts.
+- **Google Flow (Veo 3.1) and Google Flow Music (Lyria 3.5):** the cinematics, the animated menu background and the menu music.
+
+Changes were checked with the project's validator and test scripts; each PR includes its QA evidence.

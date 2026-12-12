@@ -24,9 +24,9 @@ Nuestro equipo aportó cuatro cosas:
 
 - GameMaker LTS, lenguaje GML. Validación estática con `python tools/validate_project.py`.
 - **PR #6:** probado en Windows y en un teléfono Android físico (Samsung Galaxy S22+); [resultados y límites](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/blob/main/docs/pruebas-pr-6-2026-11-14.md). Publicado en la versión 0.1.10 de la prueba cerrada de Google Play.
-- **PR #12:** matriz manual de 12 casos en Windows ([`docs/noche3/pruebas.md`](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/blob/main/docs/noche3/pruebas.md)) y [QA del curso](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/blob/main/docs/qa/pr-12-noche3-operadora.md).
-- **PR #11:** [QA del curso](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/blob/main/docs/qa/pr-11-oficina-noche.md) en Windows.
-- **Límites:** la Noche 3 y la oficina de noche no se verificaron en un dispositivo Android; no se probó en iOS.
+- **PR #12:** matriz manual de 12 casos en Windows ([`docs/noche3/pruebas.md`](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/blob/main/docs/noche3/pruebas.md)) y [QA del curso](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/blob/main/docs/qa/pr-12-noche3-operadora.md) en Windows y en un emulador con Android 16.
+- **PR #11:** [QA del curso](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/blob/main/docs/qa/pr-11-oficina-noche.md) en Windows y en un emulador con Android 16.
+- **Límites:** la Noche 3 y la oficina de noche se probaron en Android solo en emulador, no en un teléfono físico; con la oficina de noche, el teléfono y la Operadora se probaron solo en Windows. No se probó en iOS.
 
 ### Cómo compilar y ejecutar
 
@@ -41,7 +41,7 @@ Nuestro equipo aportó cuatro cosas:
 
 | PR | Aportación | Commits |
 |---|---|---|
-| [#5](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/5) | Auditoría de código y recursos | — |
+| [#5](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/5) | Auditoría de código y recursos | [`7db02c5`](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/5/commits/7db02c5), [`f72549e`](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/5/commits/f72549e), [`6ef7d9c`](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/5/commits/6ef7d9c), [`87067bd`](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/5/commits/87067bd), [`a33c83b`](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/5/commits/a33c83b) |
 | [#6](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/6) | Botón de Opciones en el menú y su panel de volumen y progreso | [`081975c`](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/commit/081975c) |
 | [#12](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/12) | Sprites y los 23 sonidos de la Noche 3, guion de audios y procedencia de recursos, capturas de antes y después | [`060ad91`](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/commit/060ad91), [`4c52c4f`](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/commit/4c52c4f), [`43fbc62`](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/commit/43fbc62) |
 | [#11](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/pull/11) | Oficina y puerta de noche, palanca del láser, terminal en el monitor y parpadeo de la luz | [`b5c24bf`](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/commit/b5c24bf), [`69f17cb`](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/commit/69f17cb), [`4a4cb0f`](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/commit/4a4cb0f), [`9433483`](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/commit/9433483) |
@@ -79,7 +79,7 @@ Juego original: Carlos Adrián Hernández Torres. *Five Nights at Freddy's* es m
   - **@VictorMoreno-Code:** volume applied to game sounds; the Operator, her phone with missed calls and the low-battery breathing.
   - **@IanRey692:** volume save/load and progress reset; Night 3 flow, stun scare and the 12-case test matrix.
 - **Run:** install GameMaker LTS, clone the course repo, run `python tools/validate_project.py`, open `Five Nights at ESCOM.yyp` and run the Windows target.
-- **Testing:** PR #6 on Windows and a Galaxy S22+; PR #12 and PR #11 on Windows with course QA records (links above). Night 3 and the Night Office were not verified on an Android device; not tested on iOS.
+- **Testing:** PR #6 on Windows and a Galaxy S22+; PR #12 and PR #11 on Windows and on an Android 16 emulator, with course QA records (links above). Night 3 and the Night Office were not tested on a physical Android phone; with the Night Office, the phone and the Operator were tested only on Windows. Not tested on iOS.
 - **Credits:** original game by Carlos Adrián Hernández Torres; course fork, integration and QA by Gabriel Hurtado Avilés. Night 3 and Night Office art and voices are AI-generated (see `docs/LICENCIAS.md`). Five Nights at Freddy's is a trademark of Scott Cawthon; this is an unofficial educational fangame.
 
 ## Evidencias / Evidence
@@ -97,3 +97,7 @@ La Operadora en la puerta de la oficina.
 ![Teléfono con una llamada perdida](docs/img/04_telefono_llamada_perdida.jpg)
 
 La pantalla del teléfono del escritorio muestra «1 llamada perdida» (`obj_Telefono`).
+
+![Oficina de noche con el láser encendido](docs/img/05_oficina_noche_laser.jpg)
+
+Oficina de noche (PR #11) con el láser encendido: la palanca con luz verde, los rayos detrás de la puerta y la terminal de seguridad en el monitor. Captura de [`docs/capturas/oficina-noche`](https://github.com/gabrielhuav/Five-Nights-at-ESCOM/tree/main/docs/capturas/oficina-noche).

@@ -4,7 +4,7 @@
 
 **Equipo:** [@TheMike54](https://github.com/TheMike54) · [@VictorMoreno-Code](https://github.com/VictorMoreno-Code) · [@IanRey692](https://github.com/IanRey692)
 **Tecnología:** Godot 4.7.2 (GDScript) · Android `arm64`
-**Google Play:** [El Paso Final (Beta)](https://play.google.com/store/apps/details?id=com.themike54.elpasofinal)
+**Google Play:** [El Paso Final](https://play.google.com/store/apps/details?id=com.themike54.elpasofinal)
 **Origen:** [TheMike54/el-paso-final](https://github.com/TheMike54/el-paso-final), rama `main`, commit [`f0b5de3`](https://github.com/TheMike54/el-paso-final/commit/f0b5de3) (30 nov 2026)
 **Documentación de IA:** [README for IAS](docs/README-for-IAS.md)
 
@@ -22,15 +22,15 @@ Lo que se puede jugar en la versión entregada:
 - **Controles:** botones táctiles que el jugador puede acomodar con un editor, y soporte para control físico (probado con un control Xbox).
 - **Calidad:** validador del proyecto, guiones de prueba automatizados y CI en GitHub Actions; ajustes para que corra en teléfonos de gama baja.
 
-![Las Raíces en un teléfono Android](docs/img/02_las_raices_gameplay.jpg)
+![La Celda, la zona inicial](docs/img/02_la_celda.jpg)
 
-Las Raíces con los controles táctiles en pantalla (Curar, Atacar, Saltar, Pausa y Mapa).
+Primera sala de La Celda (PR #11): la lámpara, el pizarrón, la puerta de salida y las raíces que salen del piso. Captura en Windows a 1280×720.
 
 ### Descárgalo en Google Play
 
-El juego está publicado como **beta abierta** en Google Play: cualquiera puede instalarlo desde el enlace y las actualizaciones llegan como versiones beta.
+El juego está publicado en **producción** en Google Play desde el 4 de diciembre de 2026, disponible en México. La versión de la tienda es la 0.1.0 e incluye La Celda, la primera zona; Las Raíces está en el código entregado (`f0b5de3`) y se juega compilando el proyecto.
 
-<a href="https://play.google.com/store/apps/details?id=com.themike54.elpasofinal"><img src="docs/img/03_google_play_beta.jpg" width="320" alt="Ficha de El Paso Final (Beta) en Google Play"></a>
+<a href="https://play.google.com/store/apps/details?id=com.themike54.elpasofinal"><img src="docs/img/03_google_play.jpg" width="640" alt="Ficha de El Paso Final en Google Play"></a>
 
 **[Instalar El Paso Final desde Google Play](https://play.google.com/store/apps/details?id=com.themike54.elpasofinal)** (paquete `com.themike54.elpasofinal`, apto para mayores de 10 años).
 
@@ -58,7 +58,7 @@ setx GODOT_PATH "C:\ruta\a\Godot_v4.7.2-stable_win64_console.exe"   # abrir una 
 & $env:GODOT_PATH --path . --editor
 ```
 
-Para jugarlo sin compilar, instálalo desde [Google Play](https://play.google.com/store/apps/details?id=com.themike54.elpasofinal).
+Para jugar La Celda sin compilar, instala la versión de [Google Play](https://play.google.com/store/apps/details?id=com.themike54.elpasofinal).
 
 ### Qué hizo cada integrante
 
@@ -81,7 +81,7 @@ Base del proyecto, núcleo del juego, La Celda, menús y publicación.
 | El Eterno de `raices_3` también entrega el mapa de La Celda | [#66](https://github.com/TheMike54/el-paso-final/pull/66) |
 | Respuestas largas de la caja de preguntas y sliders del editor táctil | [#76](https://github.com/TheMike54/el-paso-final/pull/76) |
 
-También documentó el estado y las decisiones del proyecto ([#43](https://github.com/TheMike54/el-paso-final/pull/43), [#59](https://github.com/TheMike54/el-paso-final/pull/59), [#65](https://github.com/TheMike54/el-paso-final/pull/65)) y publica el juego en Google Play.
+También documentó el estado y las decisiones del proyecto ([#43](https://github.com/TheMike54/el-paso-final/pull/43), [#59](https://github.com/TheMike54/el-paso-final/pull/59), [#65](https://github.com/TheMike54/el-paso-final/pull/65)), publica el juego en Google Play y revisó los PR del equipo ([#31](https://github.com/TheMike54/el-paso-final/pull/31), [#32](https://github.com/TheMike54/el-paso-final/pull/32), [#33](https://github.com/TheMike54/el-paso-final/pull/33), [#34](https://github.com/TheMike54/el-paso-final/pull/34), [#35](https://github.com/TheMike54/el-paso-final/pull/35), [#36](https://github.com/TheMike54/el-paso-final/pull/36), [#38](https://github.com/TheMike54/el-paso-final/pull/38), [#41](https://github.com/TheMike54/el-paso-final/pull/41), [#42](https://github.com/TheMike54/el-paso-final/pull/42)).
 
 #### @VictorMoreno-Code
 
@@ -122,20 +122,20 @@ El código es MIT; el arte, la música y los textos son del equipo con todos los
 
 **El Paso Final** is an original 2D metroidvania for Android built by our team in Godot 4.7.2 (GDScript). An ESCOM student falls asleep rehearsing his thesis presentation and wakes up beneath the school; to graduate he must climb back to his classroom and beat three thesis-committee bosses.
 
-- **Play it:** open beta on [Google Play](https://play.google.com/store/apps/details?id=com.themike54.elpasofinal) — anyone can install it from the link.
+- **Play it:** in production on [Google Play](https://play.google.com/store/apps/details?id=com.themike54.elpasofinal) since December 4, 2026, available in Mexico. The store version (0.1.0) includes La Celda, the first zone; Las Raíces is in the submitted code and requires building the project.
 - **What is playable:** two zones (La Celda and the full Las Raíces zone with the Cockroach, Spitting Mushroom and Moth enemies, a bench, the Eterno NPC and the dash ability), katana combat, healing, wall jump, save slots, map, shop, fast travel, charms and tools, customizable touch controls and gamepad support.
 - **Source:** [TheMike54/el-paso-final](https://github.com/TheMike54/el-paso-final), `main` at [`f0b5de3`](https://github.com/TheMike54/el-paso-final/commit/f0b5de3). No game source is copied here.
 - **Run:** install Godot 4.7.2 stable, clone the repo, run the import, `verificar-entorno.ps1` and `validar.ps1` (commands above).
 - **Testing:** validator, scripted tests and CI in the source repo; manual tests on a Galaxy Tab S9 FE with an Xbox controller ([#3](https://github.com/TheMike54/el-paso-final/issues/3)) and on a phone with a controller ([#4](https://github.com/TheMike54/el-paso-final/issues/4)). Not tested on iOS.
 - **Who did what:**
-  - **@TheMike54:** project setup, validator and CI, game core, enemies/shop/fast travel, La Celda, menus, fixes and Google Play publishing (#1, #5, #6, #11, #30, #37, #39, #64, #66, #76).
+  - **@TheMike54:** project setup, validator and CI, game core, enemies/shop/fast travel, La Celda, menus, fixes and Google Play publishing (#1, #5, #6, #11, #30, #37, #39, #64, #66, #76), project documentation (#43, #59, #65) and review of nine teammates' PRs (#31 to #36, #38, #41, #42).
   - **@VictorMoreno-Code:** charm icons, backpack questions, Spitting Mushroom, dash room and closing screen, second half of Las Raíces, background layers and closing music (#32, #33, #35, #36, #38, #68, #69); tablet QA.
   - **@IanRey692:** Las Raíces base and first half (with the Moth), Cockroach enemy, hidden ledge, Las Raíces music and enemy art (#31, #34, #41, #42, #74, #75); phone QA.
 - **Credits and licenses:** code is MIT; art, music and story text belong to the team (all rights reserved); Cabin Sketch font under SIL OFL 1.1. AI use is disclosed in the [README for IAS](docs/README-for-IAS.md).
 
 ## Evidencias / Evidence
 
-Las dos capturas de arriba son del juego en Android (menú principal y Las Raíces). Abajo, recursos de las aportaciones de @VictorMoreno-Code tomados del repositorio en el commit entregado:
+Las capturas de arriba muestran el menú principal, la primera sala de La Celda y la ficha de Google Play. Abajo, recursos de las aportaciones de @VictorMoreno-Code tomados del repositorio en el commit entregado:
 
 ![Siete íconos de amuletos](docs/img/04_amuletos_7_iconos.png)
 
